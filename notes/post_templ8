@@ -8,4 +8,11 @@ words words words.
 more words
 ![bunnies in love](/assets/images/love_rabbits.gif)
 words 
+Bold	**bold**
+Italics	*italic*
+Link	[click here](https://crouton.net)
+Image	![description](/assets/images/photo.jpg)
+Divider	---
+Heading	## my heading
+Quote	> something i said
 annoying whiny central
