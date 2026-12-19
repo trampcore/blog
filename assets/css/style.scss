@@ -1,0 +1,27 @@
+
+---
+---
+
+@import "{{ site.theme }}";
+
+/* TRAMPCORE CUSTOM STYLES */
+
+/* Main page background and text */
+body {
+    background-color: #f5f1eb;
+    color: #333333;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #333333;
+}
+
+/* Links */
+a {
+    color: #8b4545;
+}
+
+a:hover {
+    color: #b06b6b;
+}
