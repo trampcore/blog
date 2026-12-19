@@ -60,3 +60,28 @@ footer p {
 footer {
     line-height: 1.8;
 }
+
+/* BLOG POST IMAGES */
+
+.post-card img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 4px;
+}
+.post-card img.img-small {
+    width: 35%;
+}
+
+.post-card img.img-medium {
+    width: 60%;
+}
+
+.post-card img.img-large {
+    width: 85%;
+}
+
+.post-card img.img-full {
+    width: 100%;
+}
