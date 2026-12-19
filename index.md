@@ -9,7 +9,7 @@ on the web.
 {% for post in site.posts %}
 <article class="post-card">
   <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-  <small>{{ post.date | date: "%B %d, %Y" }}</small>
+  <small>{{ post.date | date: "%m-%d-%y" }}</small>
   {{ post.excerpt }}
   <a href="{{ post.url }}">tell me more →</a>
 </article>
