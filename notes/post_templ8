@@ -11,6 +11,7 @@ words
 Bold	**bold**
 Italics	*italic*
 Link	[click here](https://crouton.net)
+link with some words [crouton lol](https://crouton.net "a website with a crouton"
 Image	![description](/assets/images/photo.jpg){: width="33%" }
 Divider	---
 Heading	## my heading
