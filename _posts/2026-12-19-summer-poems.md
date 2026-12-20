@@ -9,10 +9,13 @@ date: 2026-12-19
 six of em!
 
 ![day drinking at cheesecake factory](assets/images/cheesecake.png)
+---
 
 ![club bathroom & a dirty mirror](assets/images/summer/club bathroom.png)
+---
 
 ![the ikea nesting instinct](assets/images/summer/ikea.png)
+---
 
 ![in the passenger seat with no cell service](assets/images/summer/passenger seat.png)
 
