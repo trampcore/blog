@@ -24,7 +24,6 @@ six of em!
 ---
 
 ![value village & boxed wine](assets/images/summer/value-village.png)
-
 ---
 
 > the key is to MAKE IT
