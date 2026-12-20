@@ -14,7 +14,7 @@ six of em!
 ![club bathroom & a dirty mirror](assets/images/summer/club bathroom.png)
 ---
 
-!(assets/images/summer/ikea.png)
+![booty](assets/images/summer/ikea.png)
 ---
 
 ![in the passenger seat with no cell service](assets/images/summer/passenger seat.png)
