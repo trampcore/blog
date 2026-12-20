@@ -19,8 +19,9 @@ six of em!
 
 ![in the passenger seat with no cell service](assets/images/summer/passenger seat.png)
 --- 
-![striped tube socks](assets/images/love_rabbits.gif)
---- 
+![bunnies](/assets/images/love_rabbits.gif)
+---
+
 ![value village & boxed wine](assets/images/summer/value village.png)
 
 ---
