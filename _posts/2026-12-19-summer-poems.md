@@ -23,7 +23,7 @@ six of em!
 ![bunnies](/assets/images/cheesecake-factory.png)
 ---
 
-![value village & boxed wine](assets/images/summer/value village.png)
+![value village & boxed wine](assets/images/summer/value-village.png)
 
 ---
 
