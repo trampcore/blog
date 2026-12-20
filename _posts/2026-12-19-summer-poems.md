@@ -19,7 +19,7 @@ six of em!
 
 ![in the passenger seat with no cell service](assets/images/summer/passenger seat.png)
 --- 
-![bunnies](/assets/images/love_rabbits.gif)
+![bunnies](/assets/images/cheesecake.png)
 ---
 
 ![value village & boxed wine](assets/images/summer/value village.png)
