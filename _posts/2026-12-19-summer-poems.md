@@ -13,7 +13,6 @@ six of em!
 
 ![club bathroom & a dirty mirror](assets/images/summer/club bathroom.png)
 ---
-
 ![booty](assets/images/summer/ikea.png)
 ---
 
