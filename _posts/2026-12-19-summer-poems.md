@@ -8,16 +8,18 @@ date: 2026-12-19
 
 six of em!
 
-![day drinking at cheesecake factory](assets/images/summer/cheesecake.png)
+![day drinking at cheesecake factory](assets/images/cheesecake-factory.png)
 ---
 
-![club bathroom & a dirty mirror](assets/images/summer/club bathroom.png)
----
-![booty](assets/images/summer/ikea.png)
+![club bathroom & a dirty mirror](assets/images/club-bathroom.png)
 ---
 
-![in the passenger seat with no cell service](assets/images/summer/passenger seat.png)
+![booty](assets/images/ikea.png)
+---
+
+![in the passenger seat with no cell service](assets/images/summer/passenger-seat.png)
 --- 
+
 ![bunnies](/assets/images/cheesecake-factory.png)
 ---
 
