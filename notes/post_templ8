@@ -11,7 +11,7 @@ words
 Bold	**bold**
 Italics	*italic*
 Link	[click here](https://crouton.net)
-Image	![description](/assets/images/photo.jpg)
+Image	![description](/assets/images/photo.jpg){: width="33%" }
 Divider	---
 Heading	## my heading
 Quote	> something i said
