@@ -22,5 +22,10 @@ Heading	## my heading
 > - more bullet .
 >
 >  *italic word* then something **bold**.
+
+To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
+
+\* Without the backslash, this would be a bullet in an unordered list.
+
 Quote	> something i said
 annoying whiny central
