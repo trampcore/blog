@@ -6,15 +6,28 @@ date: 2026-12-20
 
 words words words.
 more words
-![bunnies in love](/assets/images/love_rabbits.gif)
-words 
-Bold	**bold**
-Italics	*italic*
-Link	[click here](https://crouton.net)
-link with some words [crouton lol](https://crouton.net "a website with a crouton"
-Image	![description](/assets/images/photo.jpg){: width="33%" }
+
+links and images: 
+
+image
+![bunnies in love](/assets/images/love_rabbits.gif) 
+
+Link
+[click here](https://crouton.net)
+
+link with some words
+[crouton lol](https://crouton.net "a website with a crouton"
+
+Image size changing
+![description](/assets/images/photo.jpg){: width="33%" }
+
+image link
+[![Alt text](https://example.com)](https://example.com)
+
 Divider	---
 Heading	## my heading
+Bold	**bold**
+Italics	*italic*
 
 > #### nested block quotes!
 >
@@ -24,7 +37,6 @@ Heading	## my heading
 >  *italic word* then something **bold**.
 
 To display a literal character that would otherwise be used to format text in a Markdown document, add a backslash (\) in front of the character.
-
 \* Without the backslash, this would be a bullet in an unordered list.
 
 Quote	> something i said
