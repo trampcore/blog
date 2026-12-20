@@ -14,5 +14,12 @@ Link	[click here](https://crouton.net)
 Image	![description](/assets/images/photo.jpg){: width="33%" }
 Divider	---
 Heading	## my heading
+
+> #### nested block quotes!
+>
+> - bullet points
+> - more bullet .
+>
+>  *italic word* then something **bold**.
 Quote	> something i said
 annoying whiny central
