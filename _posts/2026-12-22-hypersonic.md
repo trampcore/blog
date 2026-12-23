@@ -9,7 +9,7 @@ overdosing in the champagne bath
 
 sit in the winter sun and ruminate 
 
-being ashamed of it: just their way of tasting you 
+being ashamed of it's just their way of tasting you 
 
 lick the sugar rim clean
 
