@@ -4,7 +4,7 @@ layout: default
 
 # woolgathering
 
-on the web.
+on the web
 
 {% for post in site.posts %}
 <article class="post-card">
